@@ -31,3 +31,10 @@
    - Have a system to recognize every image at a time.
    - How much work can be done when someone takes a photo?
        * Put a sticker on that book and say that sticker is 1, for example.
+* We don't want to be developing those apps, but we might want to advise on it if that is the way it goes.
+   - Some processing instead of just associating those images with the books.
+   - The main challenge is that all the writing is NOT in English, so when they take the photo, if it has a sophisticated enough app, it could do OCR right then.
+       * The problem is most OCR parses for English!
+* Scribe is made for things you can OCR.
+   - If you could highlight it and say OCR this, I think it is Cyrillic or some other language for example.
+  
