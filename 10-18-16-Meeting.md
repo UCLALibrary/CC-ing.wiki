@@ -1,3 +1,9 @@
+**Tasks:**
+* Research open source tools we can use.
+* Set up AWS so we can start deploying a backend.
+* Settle on the backend we want to use (Rails?, Node?, etc.).
+
+**General Notes:**
 * Build an OCR module.
 * Workflow we want:
     - Books aren't catalogued and they are far away in Wilshire
