@@ -1,5 +1,5 @@
 **Tasks:**
-* Research open source tools we can use.
+* Research open source tools we can use (Scribe or another tool?).
 * Set up AWS so we can start deploying a backend.
 * Settle on the backend we want to use (Rails?, Node?, etc.).
 
