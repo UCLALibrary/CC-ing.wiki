@@ -1,6 +1,6 @@
 * Build an OCR module.
 * Workflow we want:
-- Books aren't catalogued and they are far away in Wilshire
+    - Books aren't catalogued and they are far away in Wilshire
 - There are two stacks of books and one is stuff they really want to catalogue and the other stack is all the other books they can't even read.
 - They would still like to catalogue them and we could be working with either pile and decide what the priorities are.
 - Someone there will take photos and it should be the inside cover with the title page and have fewer graphics.
