@@ -37,4 +37,10 @@
        * The problem is most OCR parses for English!
 * Scribe is made for things you can OCR.
    - If you could highlight it and say OCR this, I think it is Cyrillic or some other language for example.
-  
+* This technology could be used for a lot of other usages such as image tagging.
+* If we could auto-OCR that, we could have a crowd sourcing interface and detect text blocks.
+   - This could be highlighted on the page you are seeing.
+* Scribe has their own engine of OCR or do they use a third-party OCR.
+   - Use a framework for tagging images and provide this functionality.
+   - I think this text is in this region and make these interfaces where people can power through large quantities and verify someone's transcription. 
+* **Look up open source projects that would best suit our needs! (Should we use Scribe or what do we need to do? Web or mobile?)**
