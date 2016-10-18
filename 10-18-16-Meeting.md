@@ -44,3 +44,4 @@
    - Use a framework for tagging images and provide this functionality.
    - I think this text is in this region and make these interfaces where people can power through large quantities and verify someone's transcription. 
 * **Look up open source projects that would best suit our needs! (Should we use Scribe or what do we need to do? Web or mobile?)**
+   - OCR is a bit expensive, but it can run on smartphones.
