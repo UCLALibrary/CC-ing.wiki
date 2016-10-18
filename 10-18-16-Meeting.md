@@ -19,3 +19,8 @@
    - If you have a bunch of book records, just output them as XML files and it is just a bulk upload and this should be pretty easy once we have data in the right format.
    - Some of the new books when they come in are given a lightweight catalog record.
 * **Special case for when a book comes in with a number already on the book, but when we find the database, there is no metadata. Have to update that!**
+* Images are already taken and you just take more images and transcribe or check the OCR on the title page.
+   - Volunteers right now have to look at the physical book, but we just want them to look at the images of the book.
+   - It will be automatic but volunteers double check if the identification is correct or not.
+   - Have some way of associating photos with the book.
+        * The photos they take are of that book, but it is NOT easy to tell which photo the book came from.
