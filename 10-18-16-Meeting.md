@@ -18,4 +18,4 @@
    - Voyager is a SQL database in Java behind the scenes.
    - If you have a bunch of book records, just output them as XML files and it is just a bulk upload and this should be pretty easy once we have data in the right format.
    - Some of the new books when they come in are given a lightweight catalog record.
-* Special case for when a book comes in with a number already on the book, but when we find the database, there is no metadata. Have to update that!
+* **Special case for when a book comes in with a number already on the book, but when we find the database, there is no metadata. Have to update that!**
