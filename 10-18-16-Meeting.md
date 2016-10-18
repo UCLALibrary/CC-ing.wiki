@@ -24,3 +24,10 @@
    - It will be automatic but volunteers double check if the identification is correct or not.
    - Have some way of associating photos with the book.
         * The photos they take are of that book, but it is NOT easy to tell which photo the book came from.
+* Type the information into the system and print out the labels right away.
+   - They will do a bunch of books at once and they will remember that and they will complete that whole process at that time and type in everything and wait for the printing to finish on that day so we can remember where the book is.
+   - No confusion about where the book goes, but it has slow throughput.
+   - We don't want to get too bogged down and the images for the OCR won't build a system that won't work for them.
+   - Have a system to recognize every image at a time.
+   - How much work can be done when someone takes a photo?
+       * Put a sticker on that book and say that sticker is 1, for example.
