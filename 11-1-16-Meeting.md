@@ -33,3 +33,5 @@ Layout of the project:
 * Image ingest scripts in Python
 * Tesseract OCR in Java or C++
 * Scribe in Ruby on Rails
+
+It is probably better to have it as a web socket so they can directly go to the web location and we would have a very simple interface for this.
