@@ -37,3 +37,6 @@ Layout of the project:
 It is probably better to have it as a web socket so they can directly go to the web location and we would have a very simple interface for this.
 
 http://ec2.aws.com:8134/do_ocr
+
+**After server setup**
+* Set it up so we can send an image and get some processed results sent back. Afterwards, we want to set up Scribe to annotate some basic images.
