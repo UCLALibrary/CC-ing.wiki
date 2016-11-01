@@ -15,4 +15,7 @@
     * Some tagging transcription interface like Scribe.
         * Way to handle the images easier and give a bunch of functions you can call like drag and drop layout. 
         * Don't have a recognition engine and if it recognizes a language, we will process it that way.
-        
+
+* Let's say something is a different language, how will it recognize that?
+    * Support the most popular languages so we can handle most of the books.
+    * It will take a lot of time to train Tesseract to learn these new languages.
