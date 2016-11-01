@@ -19,3 +19,17 @@
 * Let's say something is a different language, how will it recognize that?
     * Support the most popular languages so we can handle most of the books.
     * It will take a lot of time to train Tesseract to learn these new languages.
+
+**Tesseract**
+* We probably don't want to run it on all 50 languages and it needs to find text, but it won't necessarily OCR it correctly.
+     * This is where the Scribe interface will come in.
+     * The Scribe interface just gives you the text and one idea is that we can have Tesseract run on this and Scribe will let you draw a box around the text. 
+     * If we can work with the Scribe API to bound the box around Tesseract, then it would have what it thinks the text is in those boxes.
+     * At this point, the user will verify this manually and write what the actual text is.
+     * Tesseract will highlight these and this language is important, so run OCR on this again.
+          * You can use it to rerun OCR on the language. 
+
+Layout of the project:
+* Image ingest scripts in Python
+* Tesseract OCR in Java or C++
+* Scribe in Ruby on Rails
