@@ -35,3 +35,5 @@ Layout of the project:
 * Scribe in Ruby on Rails
 
 It is probably better to have it as a web socket so they can directly go to the web location and we would have a very simple interface for this.
+
+http://ec2.aws.com:8134/do_ocr
