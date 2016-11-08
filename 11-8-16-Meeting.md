@@ -5,3 +5,5 @@
 Java backend
 * Probably using Spring framework.
 * GitHub functionality already provided.
+
+Expects you to cut around the text and there are three sources that look promising.
