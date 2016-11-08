@@ -8,3 +8,4 @@ Java backend
 
 Expects you to cut around the text and there are three sources that look promising.
 * Find something that can make this project work.
+* Assuming that images are already assigned so one type.
