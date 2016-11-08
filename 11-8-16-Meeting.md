@@ -7,3 +7,4 @@ Java backend
 * GitHub functionality already provided.
 
 Expects you to cut around the text and there are three sources that look promising.
+* Find something that can make this project work.
