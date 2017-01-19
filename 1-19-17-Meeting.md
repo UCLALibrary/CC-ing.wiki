@@ -1,1 +1,1 @@
-For Matt, work on a dummy page and try to get it annotating stuff purely on the Scribe side.
+For Matt + Rails team, work on a dummy page and try to get it annotating stuff purely on the Scribe side.
