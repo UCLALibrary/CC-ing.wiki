@@ -11,3 +11,5 @@
 
 * Johnny's machine learning libraries:
      * Weka - machine learning library in Java
+
+* Show off Scribe interface ASAP and make it cool!
