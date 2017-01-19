@@ -8,3 +8,6 @@
 * Java server won't give info such as author, title, etc.
      * When you configure a Scribe service, you give it a config file.
      * Scribe can give bounding boxes, which you can do image decomposition to do it automatically (hopefully in the near future?)
+
+* Johnny's machine learning libraries:
+     * Weka - machine learning library in Java
