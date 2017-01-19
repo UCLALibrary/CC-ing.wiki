@@ -4,3 +4,6 @@
 
 * Need some logic to get images of books so we don't have to necessarily upload them.
      * Run some script using the API and insert that data and put the images themselves into the Scribe workflow.
+
+* Java server won't give info such as author, title, etc.
+     * When you configure a Scribe service, you give it a config file.
