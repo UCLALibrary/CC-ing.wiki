@@ -16,3 +16,6 @@ Try to set up Scribe so that everything will be transcribed.
 * Get data from OCR into Scribe in the first place.
 * To troubleshoot the importing, set up a test site, see where the database changes.
 * Figuring out the output step and scribe does something to output the results and we want to look at the files now.
+
+Possible future goals:
+* Add in image detection and classification tools.
