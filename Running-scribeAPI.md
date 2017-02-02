@@ -1,4 +1,4 @@
-After setting up, it is important to run these three commands on separate Terminal tabs inside the /scribeAPI directory.
+After setting up, it is important to run these three commands **in order on separate Terminal tabs inside the /scribeAPI directory**.
 
 1. mongod 
     * This is for running the MongoDB
