@@ -6,6 +6,7 @@
 * sudo nano /etc/systemd/system/mongodb.service
 
 * paste the following contents in the file
+               
                [Unit]
                Description=High-performance, schema-free document-oriented database
                After=network.target
