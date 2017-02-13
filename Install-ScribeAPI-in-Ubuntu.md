@@ -41,7 +41,7 @@
 
 * The status should look something like this
 
-          mongodb.service - High-performance, schema-free document-oriented database
+         mongodb.service - High-performance, schema-free document-oriented database
            Loaded: loaded (/etc/systemd/system/mongodb.service; enabled; vendor preset: enabled)
            Active: active (running) since Mon 2016-04-25 14:57:20 EDT; 1min 30s ago
          Main PID: 4093 (mongod)
