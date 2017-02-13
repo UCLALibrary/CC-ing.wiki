@@ -52,7 +52,7 @@
            CGroup: /system.slice/mongodb.service
                    └─4093 /usr/bin/mongod --quiet --config /etc/mongod.conf
 
-* Exit out of the status (use force quit of necessary)
+* Exit out of the status (use force quit if necessary)
 
 * Enable automatically starting MongoDB
  
