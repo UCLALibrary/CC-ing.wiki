@@ -122,7 +122,7 @@
 ## Setup Project
 
   ```bash
-  rake project:load['cc-ing', workflows] # if necessary
+  rake project:load['cc-ing',workflows] # if necessary
   rake project:load['cc-ing']
   ```
 ## Run Project
