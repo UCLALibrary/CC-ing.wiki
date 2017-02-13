@@ -52,15 +52,15 @@
            CGroup: /system.slice/mongodb.service
                    └─4093 /usr/bin/mongod --quiet --config /etc/mongod.conf
 
-* Quit the status (use force quit of necessary)
+* Exit out of the status (use force quit of necessary)
 
 * Enable automatically starting MongoDB
  
-       sudo systemctl enable mongodb
+        sudo systemctl enable mongodb
 
 * Start MongoDB
 
-       sudo service mongodb start
+        sudo service mongodb start
 
 ## Install RVM & Ruby:
 
