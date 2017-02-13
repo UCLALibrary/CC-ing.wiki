@@ -8,15 +8,15 @@
 * paste the following contents in the file
                
         [Unit]
-               Description=High-performance, schema-free document-oriented database
-               After=network.target
+        Description=High-performance, schema-free document-oriented database
+        After=network.target
 
-               [Service]
-    User=mongodb
-    ExecStart=/usr/bin/mongod --quiet --config /etc/mongod.conf
+        [Service]
+        User=mongodb
+        ExecStart=/usr/bin/mongod --quiet --config /etc/mongod.conf
 
-    [Install]
-    WantedBy=multi-user.target
+        [Install]
+        WantedBy=multi-user.target
 
 sudo systemctl start mongodb
 sudo systemctl status mongodb
