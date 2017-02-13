@@ -1,4 +1,4 @@
-## Adding MongoDB
+## Install & Start MongoDB:
 * Import key      
 
         sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927
@@ -41,7 +41,7 @@
 
 * The status should look something like this
 
-         mongodb.service - High-performance, schema-free document-oriented database
+        mongodb.service - High-performance, schema-free document-oriented database
            Loaded: loaded (/etc/systemd/system/mongodb.service; enabled; vendor preset: enabled)
            Active: active (running) since Mon 2016-04-25 14:57:20 EDT; 1min 30s ago
          Main PID: 4093 (mongod)
@@ -51,13 +51,48 @@
            CGroup: /system.slice/mongodb.service
                    └─4093 /usr/bin/mongod --quiet --config /etc/mongod.conf
 
+* Quit the status (use force quit of necessary)
 
-(force quit) Ctrl + C
-sudo systemctl enable mongodb
-
-(start mongodb)
-sudo service mongodb start
-
-##
-
+* Enable automatically starting MongoDB
  
+       sudo systemctl enable mongodb
+
+* Start MongoDB
+
+       sudo service mongodb start
+
+## Install RVM & Ruby:
+
+       sudo apt-get install curl
+       \curl -sSL https://get.rvm.io | bash
+       source /home/`whoami`/.rvm/scripts/rvm
+       rvm requirements
+       rvm install 2.1.5
+       rvm use 2.1.5 --default
+
+## Install Node:
+
+       sudo apt-get install nodejs
+       sudo apt-get install npm
+       npm config set registry http://registry.npmjs.org/
+
+## Clone Project:
+
+       git clone <Repository URL>
+       cd <Location You Cloned CC-ing>/CC-ing
+       cd scribeAPI
+
+## Setup Gems and Modules
+
+       gem install bundle # if you don't already have it
+       bundle
+       npm install
+
+## Setup Project
+
+      rake project:load['cc-ing', workflows] # if necessary
+      rake project:load['cc-ing']
+
+## Run Project
+
+      rails s
