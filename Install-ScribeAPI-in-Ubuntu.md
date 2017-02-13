@@ -7,7 +7,7 @@
 
 * paste the following contents in the file
                
-     [Unit]
+        [Unit]
                Description=High-performance, schema-free document-oriented database
                After=network.target
 
