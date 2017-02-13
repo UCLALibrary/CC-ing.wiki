@@ -85,13 +85,13 @@
 
 ## Setup Gems and Modules
 
-       gem install bundle # if you don't already have it
+       gem install bundle *# if you don't already have it*
        bundle
        npm install
 
 ## Setup Project
 
-      rake project:load['cc-ing', workflows] # if necessary
+      rake project:load['cc-ing', workflows] *# if necessary*
       rake project:load['cc-ing']
 
 ## Run Project
