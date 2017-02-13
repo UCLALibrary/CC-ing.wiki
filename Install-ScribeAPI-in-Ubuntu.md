@@ -32,8 +32,27 @@
         [Install]
         WantedBy=multi-user.target
 
-sudo systemctl start mongodb
-sudo systemctl status mongodb
+* Start the newly created service
+        sudo systemctl start mongodb
+
+* Check the service status
+
+        sudo systemctl status mongodb
+
+* The status should look something like this
+
+Output
+
+        ● mongodb.service - High-performance, schema-free document-oriented database
+           Loaded: loaded (/etc/systemd/system/mongodb.service; enabled; vendor preset: enabled)
+           Active: active (running) since Mon 2016-04-25 14:57:20 EDT; 1min 30s ago
+         Main PID: 4093 (mongod)
+            Tasks: 16 (limit: 512)
+           Memory: 47.1M
+              CPU: 1.224s
+           CGroup: /system.slice/mongodb.service
+                   └─4093 /usr/bin/mongod --quiet --config /etc/mongod.conf
+
 (force quit) Ctrl + C
 sudo systemctl enable mongodb
 
