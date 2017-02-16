@@ -21,3 +21,4 @@ Peter
 
 Goals:
 * Try to put it on EC2 demo.
+* Figure out if scribeAPI has an open API to handle requests from Spring server.
