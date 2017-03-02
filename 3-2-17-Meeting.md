@@ -6,3 +6,4 @@ Machine Learning:
      * Will involve training data to get locations, sizes, and number of characters.
      * To have some degree of success, we need to bootstrap some training data and have a dataset of book covers and metadata about the books, which Amazon gives you.
          * If you run OCR on this cover image, then you know the name of the author is here on the image.
+* Depending on how much money and time, you can do it yourself, you can pay someone to label it for you, or bootstrap from existing datasets
