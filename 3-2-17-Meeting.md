@@ -15,3 +15,5 @@ Online books and the full text is a way of keeping track of the books, authors, 
 
 Training Sets
 * Figure out a way how to train the data so that we get the machine learning very solid.
+
+Feel free to put in tasks for this.
