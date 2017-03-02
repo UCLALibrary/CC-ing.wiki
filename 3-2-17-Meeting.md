@@ -7,3 +7,6 @@ Machine Learning:
      * To have some degree of success, we need to bootstrap some training data and have a dataset of book covers and metadata about the books, which Amazon gives you.
          * If you run OCR on this cover image, then you know the name of the author is here on the image.
 * Depending on how much money and time, you can do it yourself, you can pay someone to label it for you, or bootstrap from existing datasets
+
+Online books and the full text is a way of keeping track of the books, authors, and titles. 
+* These book cover images can have an ID that we can match to a record somewhere else, and we should have all of this data combined together.
