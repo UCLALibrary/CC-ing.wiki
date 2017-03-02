@@ -12,3 +12,6 @@ Online books and the full text is a way of keeping track of the books, authors, 
 * These book cover images can have an ID that we can match to a record somewhere else, and we should have all of this data combined together.
 * Tesseract is already pretty good at guessing this language, but how would you augment the machine learning model to take into account multiple languages.
      * If it is hard to segment the letters out, this would be challenging.
+
+Training Sets
+* Figure out a way how to train the data so that we get the machine learning very solid.
