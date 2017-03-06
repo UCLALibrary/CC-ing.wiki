@@ -2,6 +2,8 @@ Info about the Ubuntu server on AWS for the CC-ing project:
 
 Domain name: ec2-54-173-153-28.compute-1.amazonaws.com
 
+To view the app online, go to: ec2-54-173-153-28.compute-1.amazonaws.com:8080
+
 Stats: it’s a t2.medium instance, with 2 vCPUs, 4 GB of RAM and 100 GB of storage. We can bump up these stats as necessary, but for now I think it should be sufficient to run a proof-of-concept Tesseract instance as well as a basic install of Scribe on it.
 
 You can access the server as user ‘ubuntu’ (which has sudo privileges) via the certificate (.pem) file. You’ll have to make sure that the file is only readable by you, i.e.:
