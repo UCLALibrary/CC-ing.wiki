@@ -15,4 +15,4 @@ $ ssh -i ccing.pem ubuntu@ec2-54-173-153-28.compute-1.amazonaws.com
 The team should feel free to change the SSH authentication method, add more users, etc. Perhaps it would be best to designate someone from the team  to be the main admin for the server — but it’s up to you.
 
 ### External Ports
-Network security settings for the server allow external connections on the usual ports 22 (SSH) and 80 (HTTP) as well as the special ports 9000, 8080, 8000, and 2222. Hopefully that will be sufficient to accommodate the externally accessible services we’ll run for the project.
+Network security settings for the server allow external connections on the usual ports 22 (SSH) and 80 (HTTP) as well as the special ports 9000, 8080, 8000, 2222, and 3000. Hopefully that will be sufficient to accommodate the externally accessible services we’ll run for the project.
