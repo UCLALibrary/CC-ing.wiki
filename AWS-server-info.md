@@ -1,5 +1,3 @@
-## Info about the Ubuntu Server on AWS for the CC-ing Project
-
 ### **To view the app online**, go to: 
 [http://ec2-54-173-153-28.compute-1.amazonaws.com:8080](http://ec2-54-173-153-28.compute-1.amazonaws.com:8080)
 
