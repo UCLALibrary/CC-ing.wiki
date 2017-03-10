@@ -29,3 +29,9 @@ Publicly accessible Box URLs?
 * We should have a Scribe interface and we can use a link to find wherever the file is and choose to run Tesseract on them.
 
 Need the test images somewhere to make it accessible. Put it on a Box or Google Folder.
+
+Machine Learning
+* Use Scribe to annotate these and figure out Title, Author, Publisher, etc.
+* Should have Cataloging page and a Title page and possibly the number of pages.
+* If humans come in, give them the box to do it manually.
+* Could possibly use Clarifai API
