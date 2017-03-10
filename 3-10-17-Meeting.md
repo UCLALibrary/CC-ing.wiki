@@ -35,3 +35,4 @@ Machine Learning
 * Should have Cataloging page and a Title page and possibly the number of pages.
 * If humans come in, give them the box to do it manually.
 * Could possibly use Clarifai API
+* Perform classification tasks as a proof-of-concept, which hopefully could gain traction.
