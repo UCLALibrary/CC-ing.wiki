@@ -7,3 +7,7 @@ Updates
      * Real-time when a new image is uploaded and we could call it and pass it into Scribe.
 * How would we know if there is a new file showing up?
      * Not sure yet. Might be another REST call to do this.
+
+Johnny - if we have 10,000 images, we could store it in a database and use the interface to load the image and do annotations on those images.
+* Technically we don't even need the REST API but it is nice to have! 
+* Get that working first and then eventually put real-time updates.
