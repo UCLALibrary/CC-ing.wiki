@@ -15,3 +15,5 @@ Johnny - if we have 10,000 images, we could store it in a database and use the i
 Peter - have it decoupled and then have metadata analysis with annotation interface and hopefully we can use it.
 
 Ankur - we need what the response for the Tesseract actually means. A bunch of slashes and numbers and figure out what it actually means.
+
+Scribe doesn't have to call Tesseract anymore. It just needs information processed by Tesseract.
