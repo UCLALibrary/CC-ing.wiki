@@ -17,3 +17,11 @@ Peter - have it decoupled and then have metadata analysis with annotation interf
 Ankur - we need what the response for the Tesseract actually means. A bunch of slashes and numbers and figure out what it actually means.
 
 * Scribe doesn't have to call Tesseract anymore. It just needs information processed by Tesseract.
+* Figure out where the database is stored.
+
+We should know what Scribe does to zoomify the image and figure out what they are putting on s3. 
+
+Spring is a Java-based server sort of like Tomcat. Where does it put its files?
+* The project has a resource folder where we put all the files.
+
+Publicly accessible Box URLs?
