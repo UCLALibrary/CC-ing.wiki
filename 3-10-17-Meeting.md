@@ -25,3 +25,4 @@ Spring is a Java-based server sort of like Tomcat. Where does it put its files?
 * The project has a resource folder where we put all the files.
 
 Publicly accessible Box URLs?
+* We want a folder with a bunch of images in it that is accessible through a hyperlink!
