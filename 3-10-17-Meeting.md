@@ -27,3 +27,5 @@ Spring is a Java-based server sort of like Tomcat. Where does it put its files?
 Publicly accessible Box URLs?
 * We want a folder with a bunch of images in it that is accessible through a hyperlink!
 * We should have a Scribe interface and we can use a link to find wherever the file is and choose to run Tesseract on them.
+
+Need the test images somewhere to make it accessible. Put it on a Box or Google Folder.
