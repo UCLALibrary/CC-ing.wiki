@@ -16,4 +16,4 @@ Peter - have it decoupled and then have metadata analysis with annotation interf
 
 Ankur - we need what the response for the Tesseract actually means. A bunch of slashes and numbers and figure out what it actually means.
 
-Scribe doesn't have to call Tesseract anymore. It just needs information processed by Tesseract.
+* Scribe doesn't have to call Tesseract anymore. It just needs information processed by Tesseract.
