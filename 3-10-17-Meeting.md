@@ -11,3 +11,7 @@ Updates
 Johnny - if we have 10,000 images, we could store it in a database and use the interface to load the image and do annotations on those images.
 * Technically we don't even need the REST API but it is nice to have! 
 * Get that working first and then eventually put real-time updates.
+
+Peter - have it decoupled and then have metadata analysis with annotation interface and hopefully we can use it.
+
+Ankur - we need what the response for the Tesseract actually means. A bunch of slashes and numbers and figure out what it actually means.
