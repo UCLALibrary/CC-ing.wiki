@@ -1,0 +1,10 @@
+Updates
+* Photo uploading - Jeff doesn't have the image uploading yet, but he found the code that corresponds to that and there are three methods of loading the subjects and redirecting that to our own database.
+* Jasmine - calling the Tesseract API. Where do you call it from?
+     * How do we actually invoke this?
+     * Do it before Rails gets involved at all so use a script or server interface to run it on a bunch of images.
+     * Pre-analyze all these things and it is NOT a real-time analysis anymore and bash processing should be fine.
+     * Real-time when a new image is uploaded and we could call it and pass it into Scribe.
+     * We could just use a Python script or any basic script to run it.
+* How would we know if there is a new file showing up?
+     * Not sure yet.
