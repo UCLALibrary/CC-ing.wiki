@@ -37,3 +37,6 @@ Machine Learning
 * Could possibly use Clarifai API
 * Perform classification tasks as a proof-of-concept, which hopefully could gain traction.
 * Data project at first and then it will become a software engineering project.
+
+Software Frameworks
+* Once they finish the work, we have the algorithm in Java before we store it into the database.
