@@ -41,3 +41,4 @@ Machine Learning
 Software Frameworks
 * Once they finish the work, we have the algorithm in Java before we store it into the database.
 * Either a separate Python service or we can build the classification in Java.
+      * Java would be done using Waka
