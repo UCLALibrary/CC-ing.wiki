@@ -42,3 +42,6 @@ Software Frameworks
 * Once they finish the work, we have the algorithm in Java before we store it into the database.
 * Either a separate Python service or we can build the classification in Java.
       * Java would be done using Waka
+
+TODO:
+* Figure out where all the metadata is going to and do more digging through the source code.
