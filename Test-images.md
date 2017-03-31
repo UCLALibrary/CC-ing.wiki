@@ -6,8 +6,8 @@ One likely workflow for CCing is that librarians will drop the book page images 
 Initial testing of this workflow with Box ran into problems because it's not clear how to get direct download links of the full-resolution versions of the cover images from Box. So for now, we've installed an Apache web server on the AWS machine and are serving the test images from there. The actual location of the images on the server is in /var/www/html/test_images. They are accessible via the web at URLs like the following:
 
 A bunch of book covers from part 9 of the Internet Archive's "Amazon covers crawl":
-http://ec2-54-173-153-28.compute-1.amazonaws.com/test_images/
+* http://ec2-54-173-153-28.compute-1.amazonaws.com/test_images/
 Some old-timey book covers that we tried to serve from Box:
-http://ec2-54-173-153-28.compute-1.amazonaws.com/test_images/old_sample/
+* http://ec2-54-173-153-28.compute-1.amazonaws.com/test_images/old_sample/
 A bunch more images from Amazon, via the IA:
-http://ec2-54-173-153-28.compute-1.amazonaws.com/test_images/amazon/
+* http://ec2-54-173-153-28.compute-1.amazonaws.com/test_images/amazon/
