@@ -9,7 +9,8 @@ Jasmine Updates
 * Get the OCR data into Scribe and writing the Ruby script for the machine learning part.
 * Figuring out how these massive codebases work and how to get your data into it and doesn't break too many things.
 
-Matthew, Jeffrey, DaLarm
+Matthew, Jeffrey, DaLarm Task Updates
 * devise gem is already used in Scribe but it is too much to extend for the purposes of our GUI.
 * Bulk uploader is a browser dependent feature.
     * Get it working for one image right now
+* Make login usable
