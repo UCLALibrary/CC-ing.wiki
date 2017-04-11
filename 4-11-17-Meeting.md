@@ -14,3 +14,5 @@ Matthew, Jeffrey, DaLarm Task Updates
 * Bulk uploader is a browser dependent feature.
     * Get it working for one image right now
 * Make login usable
+
+Export format is not as important as what the mechanism is or what the interface is to kick off the process of exporting out of Scribe.
