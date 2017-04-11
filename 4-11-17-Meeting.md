@@ -12,4 +12,4 @@ Jasmine Updates
 Matthew, Jeffrey, DaLarm
 * devise gem is already used in Scribe but it is too much to extend for the purposes of our GUI.
 * Bulk uploader is a browser dependent feature.
-    *** Get it working for one image right now ***
+    * Get it working for one image right now
