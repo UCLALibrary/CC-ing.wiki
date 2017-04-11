@@ -21,4 +21,6 @@ Export format is not as important as what the mechanism is or what the interface
 Jasmine
 * Get the metadata and then upload these photos to Scribe and she will talk to Johnny more and build a classifier for that.
 
-See how much code we can reuse and become a standard things on whatever images you have and see if you can pull out text and stuff.
+Goals
+* See how much code we can reuse and become a standard things on whatever images you have and see if you can pull out text and stuff.
+* Figure out if we can ingest more data into Scribe and Peter will go talk to the cataloguers to see if our project is something that is viable for them.
