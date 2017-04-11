@@ -16,3 +16,6 @@ Matthew, Jeffrey, DaLarm Task Updates
 * Make login usable
 
 Export format is not as important as what the mechanism is or what the interface is to kick off the process of exporting out of Scribe.
+
+Jasmine
+* Get the metadata and then upload these photos to Scribe and she will talk to Johnny more and build a classifier for that.
