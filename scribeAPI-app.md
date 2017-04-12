@@ -8,5 +8,26 @@ This wiki page is to document what the files under the app folder does.
 - stats.js.coffee - seems to make interactive analysis with charts from json data (/projects/stats.json)
 
 ### components
-Uses coffee-react which is currently deprecated <https://github.com/jsdf/coffee-react>. Here are some of the important files I noticed:
-- login.cjsx[https://github.com/UCLALibrary/CC-ing/blob/master/scribeAPI/app/assets/javascripts/components/login.cjsx]
+Uses coffee-react which is currently deprecated <https://github.com/jsdf/coffee-react>. It's a combination of react and coffescript. Here are some of the important files I noticed:
+- login.cjsx - does all the high level construction of login options
+- app-router.cjsx - routes all the main URLs to pages and renders html for each page
+- app.cjsx - renders most high-level features: main header, footer, etc.
+
+#### core-tools
+More React classes to handle little details once you select marking/transcribing
+
+#### mark/tools
+These files handle creating, dragging, deleting rectangles/circles for marking.
+
+#### transcribe
+Basically, all the interaction you do with the transcribing part of UI is all handled in these cjsx files.
+
+#### verify
+Same for verifying UI.
+
+### partials
+This folder contains files that renders three sections of the webpage: footer, main header, zooniverse-logo
+
+## stylesheets
+Everything CSS in .styl files. This is where I fixed the radius/size of the marking circles.
+
