@@ -1,4 +1,7 @@
-# assets/
+This wiki page is to document what the files under the app folder does.
+
+
+# assets folder
 
 ## javascripts
 ### admin
@@ -6,4 +9,4 @@
 
 ### components
 Uses coffee-react which is currently deprecated <https://github.com/jsdf/coffee-react>. Here are some of the important files I noticed:
-- login.cjsx [https://github.com/UCLALibrary/CC-ing/blob/master/scribeAPI/app/assets/javascripts/components/login.cjsx]
+- login.cjsx[https://github.com/UCLALibrary/CC-ing/blob/master/scribeAPI/app/assets/javascripts/components/login.cjsx]
