@@ -17,3 +17,7 @@ Jasmine
 * If we use Django for an image uploader, would it be easier?
      * **Look for ways to avoid fighting with scribe**
 * New zooniverse framework might be more supportive than scribe and could be worth checking out.
+
+* We would not lose a whole lot if we switch over to it, but then again, it might not be easier to work with.
+     * We need an API interface to work directly with scribe.
+     * See how the JavaScript is sending it back to an API endpoint for scribe if possible, and that's how it is putting in all the marked zones. However, this is NOT user-friendly and it is tough to reverse engineer it.
