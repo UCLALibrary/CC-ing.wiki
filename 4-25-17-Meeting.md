@@ -35,3 +35,6 @@ Jasmine
 
 * From OCR, we would lose the region information, but people could draw boxes around things (which is especially good for demo purposes).
     * It would be fun to see drawings in real-time for the OCR demo.
+
+**Demo**
+- Last week of May or first week of June.
