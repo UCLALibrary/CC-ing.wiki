@@ -16,3 +16,4 @@ Peter
 Jasmine
 * If we use Django for an image uploader, would it be easier?
      * **Look for ways to avoid fighting with scribe**
+* New zooniverse framework might be more supportive than scribe and could be worth checking out.
