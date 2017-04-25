@@ -25,3 +25,6 @@ Jasmine
 * Ruby and MongoDB frameworks abstract a lot of details, so we need to figure out how to fix these issues.
 
 * **See if there is a way to hack the marking interface for scribe to call the OCR from there**
+
+* Look at alternatives like zooniverse and see if there is a better option. Compare with our current pieces and we should investigate if we can call the OCR from within the marking interface directly (exploratory work).
+    * Don't want to fight with the Ruby framework and the MongoDB anymore and try to work towards some kind of demo to show Todd.
