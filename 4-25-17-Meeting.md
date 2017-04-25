@@ -32,3 +32,6 @@ Jasmine
 * What do we need to get to the training phase?
     * Jasmine: Just a lot of data.
     * Pretty much have to download it and use it to train the network or whatever model we are using.
+
+* From OCR, we would lose the region information, but people could draw boxes around things (which is especially good for demo purposes).
+    * It would be fun to see drawings in real-time for the OCR demo.
