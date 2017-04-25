@@ -23,3 +23,5 @@ Jasmine
      * See how the JavaScript is sending it back to an API endpoint for scribe if possible, and that's how it is putting in all the marked zones. However, this is NOT user-friendly and it is tough to reverse engineer it.
 
 * Ruby and MongoDB frameworks abstract a lot of details, so we need to figure out how to fix these issues.
+
+* **See if there is a way to hack the marking interface for scribe to call the OCR from there**
