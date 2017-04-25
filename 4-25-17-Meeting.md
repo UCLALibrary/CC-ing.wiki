@@ -28,3 +28,7 @@ Jasmine
 
 * Look at alternatives like zooniverse and see if there is a better option. Compare with our current pieces and we should investigate if we can call the OCR from within the marking interface directly (exploratory work).
     * Don't want to fight with the Ruby framework and the MongoDB anymore and try to work towards some kind of demo to show Todd.
+
+* What do we need to get to the training phase?
+    * Jasmine: Just a lot of data.
+    * Pretty much have to download it and use it to train the network or whatever model we are using.
