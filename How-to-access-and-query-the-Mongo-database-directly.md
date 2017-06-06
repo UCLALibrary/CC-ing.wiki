@@ -6,5 +6,5 @@
 
 Other potentially interesting collections:
 * > db.classifications.find()
-* > db.subjects.find()
+* > db.subject_sets.find()
 * > db.workflows.find()
