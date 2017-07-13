@@ -11,6 +11,7 @@ https://docs.google.com/presentation/d/1pGWDBy5ff5xHdb0Ys462BXRf0IjP2zNrlt4sBfYi
 
 1. Translation API implementation
 1. Creating a test image set/developing workflow for uploading
+1. Continuing work on using the Rails API interfaces to insert transcription data from Tesseract OCR into Scribe
 1. Exporting data from Scribe and formatting it as catalog input records
 
 
