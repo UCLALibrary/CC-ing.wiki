@@ -1,3 +1,9 @@
+## Onboarding steps for new members:
+1. Sign up for Library Slack at https://uclalibrary.slack.com/signup (existing members will add you to the #CCing channel)
+1. Send your github account to an existing member to be granted access to the repo (https://github.com/UCLALibrary/CC-ing)
+1. Pete will email you other info as needed
+1. Look through the documentation and code!
+
 Slides from CCing progress report, June 2017:
 https://docs.google.com/presentation/d/1pGWDBy5ff5xHdb0Ys462BXRf0IjP2zNrlt4sBfYiAvw/edit#slide=id.p
 
