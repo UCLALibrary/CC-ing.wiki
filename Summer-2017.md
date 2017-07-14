@@ -9,9 +9,10 @@ https://docs.google.com/presentation/d/1pGWDBy5ff5xHdb0Ys462BXRf0IjP2zNrlt4sBfYi
 
 ## Potential summer projects:
 
-1. Translation API implementation
+1. Translation API implementation (probably Python client-server coding -- need to choose an API (probably Google), figure out how to query it, etc.)
 1. Creating a test image set/developing workflow for uploading
 1. Continuing work on using the Rails API interfaces to insert transcription data from Tesseract OCR into Scribe
-1. Exporting data from Scribe and formatting it as catalog input records
+1. Extending Scribe DB schema to include all of the catalog fields, as well as duplicate fields for each field's translation (MongoDB, Ruby/Rails)
+1. Exporting data from Scribe and formatting it as catalog input records (probably Python, JSON, XML, MongoDB?)
 
 
