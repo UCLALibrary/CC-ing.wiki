@@ -55,9 +55,9 @@ This is a framework for crowdsourcing the transcription of text-based documents.
 
 8. Load a project (replace 'PROJECT_KEY' with the name of your project e.g. 'emigrant') and start your server
    ```
-   rake project:load['PROJECT_KEY']
+   rake project:load['cc-ing',workflows] #if necessary
+   rake project:load['cc-ing']
    rails s
    ```
    Go to [http://localhost:3000/](http://localhost:3000/) in your browser
 
-Next step: [[Creating Your Project]]
