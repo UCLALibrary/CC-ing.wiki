@@ -4,10 +4,8 @@ This is a framework for crowdsourcing the transcription of text-based documents.
 
 # Download
 ***
-*
-[Vagrant](https://www.vagrantup.com/downloads.html)
-*
-[VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+* [Vagrant](https://www.vagrantup.com/downloads.html)
+* [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
 # Setup
 ***
