@@ -7,7 +7,7 @@ If you want to read in-depth documentation, click [here](https://pypi.python.org
 
 # Installation
 
-In order to use this API, you need to install it by using this commmand
+In order to use this API, you need to install it by using this command
 
     pip install googletrans
 
