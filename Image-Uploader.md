@@ -11,3 +11,7 @@ This wiki page is to document what the files under Image Uploader does.
 
 ## imageupload
   This is where you can modify the extensions that the image uploader uses. Right now it is set as JPG extensions only. You can see this in models.py
+
+## How do I view the image uploader? 
+Go to http://ec2-54-173-153-28.compute-1.amazonaws.com:3000 
+The password as of right now is password123
