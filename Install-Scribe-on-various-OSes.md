@@ -3,7 +3,7 @@
 * [Scribe Setup in OSX](#Scribe-Setup-in-OSX)
 * [Scribe setup for Ubuntu](#Scribe-setup-for-Ubuntu)
 * [Scribe setup for Windows](#Scribe-setup-for-Windows)
-* [Practical notes on installing Rails and Scribe on Mac OS X](#Practical-notes-on-installing-Rails-and-Scribe-on-Mac-OS-X)
+* [Practical notes on installing Rails and Scribe on Mac OS X](#Mac-OS-X-Rails-Notes)
 ***
 <a name="Scribe-Setup-in-OSX"></a>
 # Scribe Setup in OSX
@@ -68,7 +68,7 @@ This guide to setting up ScribeAPI in Mac OSX was taken from zooniverse's guide.
    Go to [http://localhost:3000/](http://localhost:3000/) in your browser
 
 ***
-
+<a name="Scribe-Setup-for-Ubuntu"></a>
 # Scribe setup for Ubuntu
 
 ## Install & Start MongoDB:
@@ -205,6 +205,7 @@ This guide to setting up ScribeAPI in Mac OSX was taken from zooniverse's guide.
   ```
 
 ***
+<a name="Scribe-Setup-for-Windows"></a>
 # Scribe setup for Windows
 
 This guide to setting up ScribeAPI in Windows was taken from zooniverse's guide. If you want a more in-depth documentation concerning ScribeAPI, you can check it out [here](https://github.com/zooniverse/scribeAPI)
@@ -288,6 +289,7 @@ And add the following lines to enable symbolic links:
 12. Run the server: `rails s`, and go to http://localhost:3000 in your browser.
 
 ***
+<a name="Mac-OS-X-Rails-Notes"></a>
 # Practical notes on installing Rails and Scribe on Mac OS X
 
 For basic instructions and outline, refer to: https://github.com/zooniverse/scribeAPI/wiki/Setup-Mac-OSX
