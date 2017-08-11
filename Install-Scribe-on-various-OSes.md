@@ -1,10 +1,11 @@
 # ScribeAPI installation on MacOS, Linux (Ubuntu), and Windows
 ***
-* [Scribe Setup in OSX](#markdown-header-Scribe-Setup-in-OSX)
+* [Scribe Setup in OSX](#Scribe-Setup-in-OSX)
 * [Scribe setup for Ubuntu](#Scribe-setup-for-Ubuntu)
 * [Scribe setup for Windows](#Scribe-setup-for-Windows)
 * [Practical notes on installing Rails and Scribe on Mac OS X](#Practical-notes-on-installing-Rails-and-Scribe-on-Mac-OS-X)
 ***
+<a name="Scribe-Setup-in-OSX"></a>
 # Scribe Setup in OSX
 
 This guide to setting up ScribeAPI in Mac OSX was taken from zooniverse's guide. If you want a more in-depth documentation concerning ScribeAPI, you can check it out [here](https://github.com/zooniverse/scribeAPI)
