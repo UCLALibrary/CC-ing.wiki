@@ -1,7 +1,9 @@
 # ScribeAPI installation on MacOS, Linux (Ubuntu), and Windows
 ***
-[link-to](#Scribe-Setup-in-OSX)
-
+[Scribe Setup in OSX](#Scribe-Setup-in-OSX)
+[Scribe setup for Ubuntu](#Scribe-setup-for-Ubuntu)
+[Scribe setup for Windows](#Scribe-setup-for-Windows)
+[Practical notes on installing Rails and Scribe on Mac OS X](#Practical-notes-on-installing-Rails-and-Scribe-on-Mac-OS-X)
 ***
 # Scribe Setup in OSX
 
@@ -66,7 +68,7 @@ This guide to setting up ScribeAPI in Mac OSX was taken from zooniverse's guide.
 
 ***
 
-# Install and set up scribe in Ubuntu
+# Scribe setup for Ubuntu
 
 ## Install & Start MongoDB:
 * Import key      
