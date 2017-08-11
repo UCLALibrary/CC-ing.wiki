@@ -1,8 +1,8 @@
 # ScribeAPI installation on MacOS, Linux (Ubuntu), and Windows
 ***
 * [Scribe Setup in OSX](#Scribe-Setup-in-OSX)
-* [Scribe setup for Ubuntu](#Scribe-setup-for-Ubuntu)
-* [Scribe setup for Windows](#Scribe-setup-for-Windows)
+* [Scribe setup for Ubuntu](#Scribe-Setup-for-Ubuntu)
+* [Scribe setup for Windows](#Scribe-Setup-for-Windows)
 * [Practical notes on installing Rails and Scribe on Mac OS X](#Mac-OS-X-Rails-Notes)
 ***
 <a name="Scribe-Setup-in-OSX"></a>
