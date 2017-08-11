@@ -1,6 +1,6 @@
 # ScribeAPI installation on MacOS, Linux (Ubuntu), and Windows
 ***
-[[macos|#Scribe Setup in OSX]]
+[link-to|(#Scribe-Setup-in-OSX)
 
 ***
 # Scribe Setup in OSX
