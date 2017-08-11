@@ -1,7 +1,6 @@
-This wiki page is to document what the files under the app folder does.
+# The app/ folder
 
-
-# assets folder
+## assets folder
 
 ## javascripts
 ### admin
@@ -31,3 +30,10 @@ This folder contains files that renders three sections of the webpage: footer, m
 ## stylesheets
 Everything CSS in .styl files. This is where I fixed the radius/size of the marking circles.
 
+***
+
+Where to go to edit the html files of the website:
+
+### project/cc-ing/content
+
+This is where you can edit the html files. These html files are connected to the stylesheets. 
