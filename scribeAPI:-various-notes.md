@@ -32,7 +32,7 @@ Everything CSS in .styl files. This is where I fixed the radius/size of the mark
 
 ***
 
-Where to go to edit the html files of the website:
+# Where to go to edit the html files of the website:
 
 ### project/cc-ing/content
 
