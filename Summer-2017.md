@@ -10,7 +10,7 @@ https://docs.google.com/presentation/d/1pGWDBy5ff5xHdb0Ys462BXRf0IjP2zNrlt4sBfYi
 ## Working documentation/notes:
 
 * Jonathan's [notes](https://docs.google.com/document/d/1mXVmuU5Ne-_AvitTR1odBEvj0tOhEBTf3LROIXmfDAQ/edit) about the Scribe data model (useful for figuring out how to integrate OCR/translation data):
-
+* Jonathan's [notes](https://docs.google.com/document/d/1HcaiihWNeR141CgZ5pLRK8wiLglQ_lGF3g5Ti2PiJyI/edit) about Scribe mark classifications (useful for figuring out how to integrate OCR/translation data):
 
 ## Potential summer projects:
 
