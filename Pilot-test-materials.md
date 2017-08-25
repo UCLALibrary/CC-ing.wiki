@@ -1,3 +1,14 @@
+***
+* [Official EAL test materials](#EAL-test-materials)
+* [Previous test materials](#Previous-test-materials)
+***
+<a name="EAL-test-materials"></a>
+# Official test materials from the East Asian Library
+
+We now have 2-3 collections of ~100 books each, some already with UCLA Library barcodes and some not, that we can use for official pilot tests. Details are available on [this Google doc](https://docs.google.com/document/d/1uhgcD6KZEzd4DM9jb3XD_CzhqVJgiw5S6jJ9StUoUx8/edit?usp=sharing).
+
+<a name="Previous-test-materials"></a>
+# Previous test materials
 Until we get actual images of book covers and title pages from the catalogers, we can use one of the Internet Archive’s extensive collections of book cover images for testing -- see for example [https://archive.org/search.php?query=book%20covers](https://archive.org/search.php?query=book%20covers).
 
 **Update as of 3/30/17**
