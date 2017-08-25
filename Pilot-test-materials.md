@@ -5,7 +5,7 @@
 <a name="EAL-test-materials"></a>
 # Official test materials from the East Asian Library
 
-We now have 2-3 collections of ~100 books each, some already with UCLA Library barcodes and some not, that we can use for official pilot tests. Details are available on [this Google doc](https://docs.google.com/document/d/1uhgcD6KZEzd4DM9jb3XD_CzhqVJgiw5S6jJ9StUoUx8/edit?usp=sharing).
+We now have 2-3 collections of ~100 books each, some already with UCLA Library barcodes and some not, that we can use for official an pilot test, i.e., taking pictures of them and their associated barcodes, using the barcodes to rename the images, and then uploading these images to Scribe. Details are available on [this Google doc](https://docs.google.com/document/d/1uhgcD6KZEzd4DM9jb3XD_CzhqVJgiw5S6jJ9StUoUx8/edit?usp=sharing).
 
 <a name="Previous-test-materials"></a>
 # Previous test materials
