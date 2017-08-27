@@ -1,16 +1,14 @@
 This wiki page is to document what the files under Image Uploader does and how to run it.
 
 
-# image-uploader/django_rest_imageupload_backend/
+##
+I created a google doc to make things neater. You guys can edit it as well. 
+[Here](https://docs.google.com/document/d/19UUmCBGMUcNBxNL5Yg_DpXXCVK7QgG2HtBz6X27aqlE/edit?usp=sharing)
 
-## backend_app
-  This is where you can add in additional hosts. You can do this by going into the settings folder.
+It should briefly explain what each component of the image uploader does.
+There's actually a YouTube tutorial of the image uploader which I found helpful to look at. 
+[Video](https://www.youtube.com/watch?v=hMiNTCIY7dw)
 
-## imageupload_frontend/static/
-  This is where you can edit the frontend aspects of the image uploader.  
-
-## imageupload
-  This is where you can modify the extensions that the image uploader uses. Right now it is set as JPG extensions only. You can see this in models.py
 
 ## How do I view the image uploader? 
 Go to http://ec2-54-173-153-28.compute-1.amazonaws.com:3000 
