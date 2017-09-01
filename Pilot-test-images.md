@@ -1,7 +1,22 @@
 ***
+* [How and where to upload test images](#how-to-upload)
 * [Official EAL test materials](#EAL-test-materials)
 * [Previous test materials](#Previous-test-materials)
 ***
+
+<a name="how-to-upload"></a>
+# How and where to upload test images
+
+Official pilot test images from the East Asian Library collections should go on the AWS server in a sub-folder of the /var/www/html/pilot_images/ directory. This way we can view them from the web ([example](http://ec2-54-173-153-28.compute-1.amazonaws.com/pilot_images/nexus5x/)) and they will be available to sites running on the Django framework as well as Tesseract OCR. Here are the steps necessary to upload the images and make them accessible. It's best to do this via the Terminal shell on Mac OS/Linux or a terminal-like environment (probably PowerShell?) on Windows.
+
+1. Copy the images from your camera/phone to a local folder on your computer, e.g., /home/pete/test_photos
+2. Log in to the AWS server using the instructions on [this](https://github.com/UCLALibrary/CC-ing/wiki/AWS-server-info) wiki page.
+3. On the AWS server, go to the pilot_images/ directory: $ cd /var/www/html/pilot_images
+4. On the AWS server, create a folder to house your images, with a descriptive name: $ mkdir nexus5x
+5. On your local machine, copy the files over to the target directory on the AWS server via SSH copy (scp):
+$ scp -i LOCATION_OF_ccing.pem_FILE /home/pete/test_photos/* ubuntu@ec2-54-173-153-28.compute-1.amazonaws.com:/var/www/html/pilot_images/nexus5x/.
+6. On the AWS server, make sure the images are world-readable: $ chmod -R 644 /var/www/html/pilot_images/nexus5x
+
 <a name="EAL-test-materials"></a>
 # Official test materials from the East Asian Library
 
