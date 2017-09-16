@@ -5,6 +5,19 @@
 * [Scribe setup for Windows](#Scribe-Setup-for-Windows)
 * [Practical notes on installing Rails and Scribe on Mac OS X](#Mac-OS-X-Rails-Notes)
 ***
+
+# Running the CC-ing site on the AWS server
+
+The steps for [Scribe setup for Ubuntu](#Scribe-Setup-for-Ubuntu) (see below) should work, but note that if the server has been rebooted, the following steps are needed to make the CC-ing Scribe app run properly at the correct URL (http://ec2-54-173-153-28.compute-1.amazonaws.com:3000/):
+
+1. SSH to the server and cd to the /home/ubuntu/CC-ing/scribeAPI folder
+2. Run the following:
+   ```
+   rvm use 2.3.1 --default
+   rake project:load['cc-ing',workflows]
+   rails s -d
+   ```
+
 <a name="Scribe-Setup-in-OSX"></a>
 # Scribe Setup in OSX
 
