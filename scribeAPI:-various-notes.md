@@ -37,3 +37,32 @@ Everything CSS in .styl files. This is where I fixed the radius/size of the mark
 ### project/cc-ing/content
 
 This is where you can edit the html files. These html files are connected to the stylesheets. 
+
+
+## Update a specific area of a project:
+
+For speed, one may wish to skip certain aspects of project load. To only update a specific area of a project, pass the optional AREA param to `project:load`:
+
+```
+  project:load[proj-name,AREA]
+```
+
+AREA can be any of the following:
+* `content`: Update page content, help texts (excluding help text occurring inside workflow jsons), & tutorials
+* `subjects`: Update groups, sets, subjects (without deleting anything)
+* `workflows`: Update workflows & tasks
+
+For example, to activate changes one has made to project title, description, or custom pages:
+```
+  project:load[proj-name,content]
+```
+
+To activate changes made to a Mark task (or anything else task related):
+```
+  project:load[proj-name,workflows]
+```
+
+After adding several new subjects csvs, to activate the new subjects (without deleting any existing):
+```
+  project:load[proj-name,subjects]
+```
