@@ -15,7 +15,7 @@ Official pilot test images from the East Asian Library collections should go on 
 4. On the AWS server, create a folder to house your images, with a descriptive name: $ mkdir nexus5x
 5. On your local machine, copy the files over to the target directory on the AWS server via SSH copy (scp):
 $ scp -i LOCATION_OF_ccing.pem_FILE /home/pete/test_photos/* ubuntu@ec2-54-173-153-28.compute-1.amazonaws.com:/var/www/html/pilot_images/nexus5x/.
-6. On the AWS server, make sure the images are world-readable: $ chmod -R 644 /var/www/html/pilot_images/nexus5x
+6. On the AWS server, make sure the images are world-readable: $ chmod -R 755 /var/www/html/pilot_images/nexus5x
 7. Open a web browser and make sure you can view the images at the expected URL: http://ec2-54-173-153-28.compute-1.amazonaws.com/pilot_images/nexus5x/
 
 <a name="EAL-test-materials"></a>
