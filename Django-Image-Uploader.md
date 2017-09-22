@@ -18,8 +18,11 @@ Note: Python 3.4+ must be installed in addition to Django 1.10 and Django Rest F
 
 ## Accessing the admin page
 Go to http://ec2-54-173-153-28.compute-1.amazonaws.com:3000/admin/
+<br>
 The account information: 
+<br>
 <b>id:</b>builducla
+<br>
 <b>password:</b>password123
 
 ## Image uploader tutorial
