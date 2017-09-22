@@ -16,6 +16,12 @@ The password as of right now is password123
 
 Note: Python 3.4+ must be installed in addition to Django 1.10 and Django Rest Framework 3.5
 
+## Accessing the admin page
+Go to http://ec2-54-173-153-28.compute-1.amazonaws.com:3000/admin/
+The account information: 
+<b>id:</b>builducla
+<b>password:</b>password123
+
 ## Image uploader tutorial
 
 1. Clone the repository recursively.
