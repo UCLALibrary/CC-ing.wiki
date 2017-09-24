@@ -17,6 +17,16 @@
 You need to use rvm 2.3.1 to ensure that you are using the right version of Rails. 
 The -d command for rails makes it so that you run the app in the background even after you log out.
 
+# Restarting Scribe
+If Scribe is already running and you want to restart it:
+<br>
+1. Find the PID and kill it:
+   ```
+   lsof -i :8000   //Change 8000 to a different port number if Scribe is running on something else.
+   kill -9 <PID>
+   ``` 
+<br>
+You might have to do sudo if nothing happens when you do lsof. After the process is killed, start the Scribe App again.
 
 # Starting up Django App (Image Uploader)
 1. Go to this directory: <b>image-uploader/django_rest_imageupload_backend/</b>
