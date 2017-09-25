@@ -1,4 +1,4 @@
-At the moment, the OCR program we have currently doesn't run properly. There's an issue with the Gradle build. <br>
+At the moment, the OCR program we have currently doesn't run properly. There's an issue with the Gradle build. <br><br>
 So until that's fixed, I made an extension to the Django app we are currently using.<br>
 It uses Tesseract so it should have the same capabilities as our other program.
 
