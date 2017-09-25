@@ -5,7 +5,6 @@ It uses Tesseract so it should have the same capabilities as our other program.
 ***
 * [Installation](#Install)
 * [How to Access the OCR App](#location)
-* [Location of Images](#Location)
 ***
 
 <a name="Install"></a>
@@ -34,8 +33,7 @@ We've included a ``Vagrantfile`` script for you to see the site in action by you
 The OCR App can be accessed by going to http://ec2-54-173-153-28.compute-1.amazonaws.com:3000/imageocr/
 <br>
 
-The left box will show the photo that you decided to use. After you press go, the right box will display <br>
-the result that the Tesseract OCR Api gave. This is only a snippet of what Tesseract can do. We'll have to mess around with it and eventually extract the data that the API gives us. This [documentation](https://github.com/sirfz/tesserocr/blob/master/tesserocr.pyx) shows the functions that we can use with this API. 
+The left box will show the photo that you decided to use. After you press go, the right box will display the result that the Tesseract OCR Api gave. This is only a snippet of what Tesseract can do. We'll have to mess around with it and eventually extract the data that the API gives us. This [documentation](https://github.com/sirfz/tesserocr/blob/master/tesserocr.pyx) shows the functions that we can use with this API. 
 
 OCRView
 -------
