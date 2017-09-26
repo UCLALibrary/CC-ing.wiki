@@ -10,11 +10,15 @@ It uses Tesseract so it should have the same capabilities as our other program.
 <a name="Install"></a>
 # Installation
 
-Tesserocr requires a fairly recent versions of `tesseract-ocr <https://github.com/tesseract-ocr>`_ and `leptonica <http://www.leptonica.com/>`_. On Ubuntu these can be installed with:
+Tesserocr requires a fairly recent versions of [tesseract-ocr](https://github.com/tesseract-ocr) and [leptonica](http://www.leptonica.com). On Ubuntu these can be installed with:
 
     $ apt install tesseract-ocr libtesseract-dev libleptonica-dev
 
-Depending on your environment, you might have to install these packages from the source code. Follow their respective documentations on instructions on how to do it. Next, you have to install the project's requirements: ::
+Depending on your environment, you might have to install these packages from the source code. Follow their respective documentations on instructions on how to do it. First, you need to <br>
+
+    $ git clone https://github.com/abarto/ocr-with-django.git
+
+Next, you have to install the project's requirements:
 
     (venv) $ pip3 install Cython==0.24.1
     (venv) $ pip3 install -r ocr_with_django/requirements.txt
@@ -24,6 +28,8 @@ and run the necessary steps to set-up the Django site:
     (venv) $ cd ocr_with_django/
     (venv) $ python manage.py migrate
     (venv) $ python manage.py collectstatic --noinput
+
+You can go [here](https://github.com/abarto/ocr-with-django.git) to look at the original.
 
 <a name="location"></a>
 # Access the OCR App
