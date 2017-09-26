@@ -10,7 +10,7 @@ It uses Tesseract so it should have the same capabilities as our other program.
 <a name="Install"></a>
 # Installation
 
-Tesserocr requires a fairly recent versions of `tesseract-ocr <https://github.com/tesseract-ocr>`_ and `leptonica <http://www.leptonica.com/>`_. On Ubuntu these can be installed with: ::
+Tesserocr requires a fairly recent versions of `tesseract-ocr <https://github.com/tesseract-ocr>`_ and `leptonica <http://www.leptonica.com/>`_. On Ubuntu these can be installed with:
 
     $ apt install tesseract-ocr libtesseract-dev libleptonica-dev
 
@@ -19,13 +19,11 @@ Depending on your environment, you might have to install these packages from the
     (venv) $ pip3 install Cython==0.24.1
     (venv) $ pip3 install -r ocr_with_django/requirements.txt
 
-and run the necessary steps to set-up the Django site: ::
+and run the necessary steps to set-up the Django site: 
 
     (venv) $ cd ocr_with_django/
     (venv) $ python manage.py migrate
     (venv) $ python manage.py collectstatic --noinput
-
-We've included a ``Vagrantfile`` script for you to see the site in action by yourself.
 
 <a name="location"></a>
 # Access the OCR App
@@ -36,6 +34,23 @@ The OCR App can be accessed by going to http://ec2-54-173-153-28.compute-1.amazo
 The left box will show the photo that you decided to use. After you press go, the right box will display the result that the Tesseract OCR Api gave. This is only a snippet of what Tesseract can do. We'll have to mess around with it and eventually extract the data that the API gives us. This [documentation](https://github.com/sirfz/tesserocr) shows examples of some of the functions that we can use.
 
 # Additional Information
+
+Django App Documentation
+-------
+
+### Appearance
+You can modify the appearance of the website in <br>
+<b>CC-ing/image-uploader/django_rest_imageupload_backend/documents/templates/documents/</b> <br>
+Modify the html file, <b> ocr_form.html </b>
+<br><br>
+You can also go to <b>CC-ing/image-uploader/django_rest_imageupload_backend/assets/css/</b> <br>
+Inside there, you can modify <b>ocr_form.css</b>
+
+
+### Tesseract API
+You can mess with the output of the API by going to <br>
+<b>CC-ing/image-uploader/django_rest_imageupload_backend/documents/</b><br>
+Open up <b>views.py</b> and implement what functions you want to use on the image inside <b>class OcrView(View)</b>
 
 OCRView
 -------
