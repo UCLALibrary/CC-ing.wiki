@@ -14,8 +14,17 @@
    rails s -d
    ```
 
+1.5 [Temporary Fix]:
+   ```
+   rvm use 2.3.1 --default
+   rake project:load['cc-ing', workflows]
+   screen -S rails  #this will make a separate session/window 
+   rails s
+   Ctrl+A then press d #this will detach that screen and you'll be able to go back to your original window.
+   ```
 You need to use rvm 2.3.1 to ensure that you are using the right version of Rails. 
 The -d command for rails makes it so that you run the app in the background even after you log out.
+However, when we use the -d command, rails is unable to properly use our styles.css. Due to this, the website's layout is weird. In order to bypass that problem, we can run rails normally using <b>rails s </b> in a separate screen.
 
 # Restarting Scribe
 If Scribe is already running and you want to restart it:
@@ -41,15 +50,16 @@ Alternate way to do the same thing:
 
 3. Do these steps if you want to run the Django app in the background:
    ```
-   screen
+   screen -S django #or some arbitrary title you want to name the screen to make it easier to reattach.
    ./runserver
-   Ctrl+A and then press d
+   Ctrl+A and then press d  #This 'detaches' the screen so you can go back to your original window.
    ```
 This creates another 'screen' or window in the server that will keep it running <br>
 while you go back to doing whatever you were working on. <br>
 You can go back to your django app server screen by doing:
    ```
-   screen -r
+   screen -r django #The title that you used to name it.
+   screen -ls #You can use this to find the id of the screens that are currently running
    ```
 
 The original command to start the server would be <b>python manage.py runserver</b> but it uses 127.0.0.1 as <br>
