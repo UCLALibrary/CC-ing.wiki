@@ -10,7 +10,7 @@
 1. After accessing the server:
    ```
    rvm use 2.3.1 --default
-   rake project load['cc-ing', workflows] 
+   rake project:load['cc-ing', workflows] 
    rails s -d
    ```
 
