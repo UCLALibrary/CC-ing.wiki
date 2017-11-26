@@ -62,7 +62,7 @@ This guide to setting up ScribeAPI in Mac OSX was taken from zooniverse's guide.
 6. Clone repository
    ```
    cd /your/web/apps/folder
-   git clone https://github.com/zooniverse/scribeAPI.git
+   git clone https://github.com/UCLALibrary/CC-ing.git
    cd scribeAPI
    ```
    
@@ -192,7 +192,7 @@ This guide to setting up ScribeAPI in Mac OSX was taken from zooniverse's guide.
 ## Clone Project:
 
   ```bash
-  git clone <Repository URL>
+  git clone https://github.com/UCLALibrary/CC-ing
   cd <Location You Cloned CC-ing>/CC-ing
   cd scribeAPI
   ```
@@ -286,7 +286,7 @@ And add the following lines to enable symbolic links:
 9. Clone project:
      ```bash
       cd /vagrant
-      git clone https://github.com/zooniverse/scribeAPI.git
+      git clone https://github.com/UCLALibrary/CC-ing.git
       cd scribeAPI
      ```                 
 10. Setup gems and modules:
