@@ -1,12 +1,14 @@
+# Outputs
+
 This wiki page is to document the input/output information. Rough outline. Add on to it as you learn more about the API.
 
-# Scibe API
+### Scibe API
 Output: JSON (I'm assuming since we convert the end result to XML from JSON format). 
 
 Edit:
 Sends a POST request containing x, y, width, height to be processed by rails app. This might be where we can hijack the data we need?
 
-# Tesseract API
+### Tesseract API
 
 Input: JPG Images only.
 
@@ -18,6 +20,7 @@ Tesseract supports various output formats: plain-text, hocr(html), pdf, tsv, inv
 
 ***
 
+# Scribe to Tesseract
 Investigating how to clip selected regions and send from Scribe:
 
 Scribe does not crop the images; it just specifies x, y, width, height of the region on the image
