@@ -16,7 +16,8 @@ Output: GSON.
 According to the GSON [documentation](https://sites.google.com/site/gson/gson-user-guide#TOC-Using-Gson), GSON is simply a Java library that we can use to convert Java Objects into JSON. Thus, if it does output as a GSON object, we can easily convert that into JSON format.
 
 Edit:
-Tesseract supports various output formats: plain-text, hocr(html), pdf, tsv, invisible-text-only pdf.
+"Tesseract supports various output formats: plain-text, hocr(html), pdf, tsv, invisible-text-only pdf." 
+from https://github.com/tesseract-ocr/tesseract
 
 ***
 
