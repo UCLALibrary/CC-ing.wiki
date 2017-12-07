@@ -23,7 +23,5 @@ Investigating how to clip selected regions and send from Scribe:
 Scribe does not crop the images; it just specifies x, y, width, height of the region on the image
 * then sends that info as a POST request
 
-Could we use [cropper.js](https://github.com/fengyuanchen/cropper)? or [croppie](https://github.com/Foliotek/Croppie)?
-* probably not cropper.js because it just hides the cut part of the image
-* but croppie generates a new image that is actually cropped, which is what we want, yes? [example](http://foliotek.github.io/Croppie/)
+We can crop the images to the specific marked regions given x, y, width, height. See [my notes](https://docs.google.com/document/d/1eR2fJghbdvunlh94VD69_P9K-Owyd0U9FAv7ZXJhXAI/edit?usp=sharing) on this (Jonathan)
 
