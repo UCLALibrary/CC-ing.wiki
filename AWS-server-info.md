@@ -1,4 +1,4 @@
-The server's public domain name is ec2-54-173-153-28.compute-1.amazonaws.com
+The server's public domain name is **ec2-54-173-153-28.compute-1.amazonaws.com**
 
 Note that this can change if the server is rebooted, so if it's not reachable over the network, please contact Peter and ask him to check the AWS control console.
 
