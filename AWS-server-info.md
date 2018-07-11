@@ -3,7 +3,7 @@ The server's public domain name is ec2-54-173-153-28.compute-1.amazonaws.com
 Note that this can change if the server is rebooted, so if it's not reachable over the network, please contact Peter and ask him to check the AWS control console.
 
 ### Stats: 
-it’s a t2.medium instance, with 2 vCPUs, 4 GB of RAM and 100 GB of storage. We can bump up these stats as necessary, but for now I think it should be sufficient to run a proof-of-concept Tesseract instance as well as a basic install of Scribe on it.
+It’s a t2.medium instance, with 2 vCPUs, 4 GB of RAM and 100 GB of storage. We can bump up these stats as necessary.
 
 ### Access:
 You can access the server as user ‘ubuntu’ (which has sudo privileges) via the certificate (.pem) file. You’ll have to make sure that the file is only readable by you, i.e.:
